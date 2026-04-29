@@ -1,4 +1,4 @@
-[gd_scene load_steps=3 format=3 uid="uid://q4r10pd77jve"]
+[gd_scene load_steps=3 format=3 uid="uid://bofbri4ciyhh4"]
 
 [ext_resource type="PackedScene" uid="uid://dbkivk3nncic7" path="res://Scenes/enemy1.tscn" id="1_gujjy"]
 
